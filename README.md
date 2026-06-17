@@ -15,20 +15,20 @@ privacy-site/
 ## Publish it (free) — copy/paste
 
 Run these **from inside this `privacy-site` folder**. Login first:
-GitHub account: **Andra99** (https://github.com/Andra99). First, create an
+GitHub account: **prodstat** (https://github.com/prodstat). First, create an
 empty **public** repo named `bangun-privacy` on github.com (don't add a README).
 
 ```bash
 # 1. Make this folder a git repo + set who commits (git has no global identity)
 git init
-git config user.name "Andra99"
+git config user.name "prodstat"
 git config user.email "recovproject@gmail.com"
 git add .
 git commit -m "Bangun privacy policy"
 git branch -M main
 
 # 2. Connect to the GitHub repo and push (login prompt appears on first push)
-git remote add origin https://github.com/Andra99/bangun-privacy.git
+git remote add origin https://github.com/prodstat/bangun-privacy.git
 git push -u origin main
 
 # 3. Enable GitHub Pages:
@@ -39,7 +39,7 @@ git push -u origin main
 Wait ~1 minute, then your public URL is (note: the domain is always lowercase):
 
 ```
-https://andra99.github.io/bangun-privacy/
+https://prodstat.github.io/bangun-privacy/
 ```
 
 ## Use the URL
