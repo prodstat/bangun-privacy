@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bangun — alarm foreground service demo</title>
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; margin: 0; padding: 24px; background: #fff; color: #222; }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  p, li { font-size: 14px; line-height: 1.5; }
+  video { width: 100%; max-width: 360px; display: block; margin: 16px 0; border: 1px solid #ccc; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Bangun — alarm foreground service (FOREGROUND_SERVICE_MEDIA_PLAYBACK)</h1>
+  <p>Screen recording of Bangun 1.0.3 (com.recovproject.bangun) on an Android 14 device:</p>
+  <ol>
+    <li>0:00 — an alarm is set for 14:52 and the screen is locked.</li>
+    <li>0:34 — at 14:52 the alarm fires: the app starts its foreground service (type <code>mediaPlayback</code>), which plays the alarm sound in a loop and shows the full-screen alarm over the lock screen.</li>
+    <li>0:46 — the ongoing alarm notification posted by the foreground service.</li>
+    <li>0:55 — the user starts the wake-up mission (math) and solves it.</li>
+    <li>1:16 — the alarm is dismissed; the sound stops and the foreground service stops immediately.</li>
+  </ol>
+  <video controls muted playsinline src="bangun_alarm_fgs_demo.webm"></video>
+  <p>The service only runs while an alarm the user scheduled is ringing.</p>
+</main>
+</body>
+</html>
